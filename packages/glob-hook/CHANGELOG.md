@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/Texarkanine/a16n/compare/@a16njs/glob-hook@1.0.1...@a16njs/glob-hook@1.0.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* **ci:** keep coverage-v8 lockstep with vitest ([#193](https://github.com/Texarkanine/a16n/issues/193)) ([cf3d2d0](https://github.com/Texarkanine/a16n/commit/cf3d2d0418ff73fc25ace02df7847eb2da217743))
+
 ## [1.0.1](https://github.com/Texarkanine/a16n/compare/@a16njs/glob-hook@1.0.0...@a16njs/glob-hook@1.0.1) (2026-08-20)
 
 
