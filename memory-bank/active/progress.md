@@ -15,3 +15,16 @@ Fix Dependabot so a vitest major updates `@vitest/coverage-v8` in the same pull 
 * Insights
     - The vitest group already exists from #187; grouping alone did not keep coverage-v8 in the major PR
     - Dependabot specificity scores exact `vitest` at 1000 and wildcard `@vitest/*` below the no-pattern `dev-deps-minor-patch` group (500), so coverage-v8 is stolen out of the vitest group
+
+## 2026-12-25 - BUILD - COMPLETE
+
+* Work completed
+    - Named `@vitest/coverage-v8` exactly in the vitest Dependabot group
+    - Added `patterns: ['*']` to the npm minor-patch catch-all groups so they cannot steal wildcard-grouped packages
+    - Ran lint, build, test, typecheck, and coverage successfully
+* Decisions made
+    - Did not add a YAML change-detector test; CI coverage already fails on mixed vitest/coverage-v8 versions
+    - Left version bumps on main unchanged; #188 still needs a recreate after this config lands
+* Insights
+    - Grouping by `@vitest/*` was already present and insufficient because of Dependabot specificity scoring
+

@@ -10,20 +10,27 @@ updates:
     groups:
       # vitest and @vitest/* publish lockstep peers (coverage-v8 requires the same vitest version).
       # Keep them in one group, including majors, so a bump cannot move one without the other.
+      # Name coverage-v8 exactly: Dependabot scores a wildcard below a no-pattern catch-all,
+      # which would steal @vitest/coverage-v8 into the minor-patch group and drop majors.
       vitest:
         patterns:
           - 'vitest'
+          - '@vitest/coverage-v8'
           - '@vitest/*'
       deps-minor-patch:
         dependency-type: 'production'
         update-types:
           - 'minor'
           - 'patch'
+        patterns:
+          - '*'
       dev-deps-minor-patch:
         dependency-type: 'development'
         update-types:
           - 'minor'
           - 'patch'
+        patterns:
+          - '*'
     open-pull-requests-limit: 10
     ignore:
       # TS 7 is a major compiler rewrite; breaks TypeDoc/Docusaurus build until deliberate migration.
