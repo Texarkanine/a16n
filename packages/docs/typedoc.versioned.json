@@ -15,15 +15,13 @@
     "Variable"
   ],
   "compilerOptions": {
-    "ignoreDeprecations": "6.0",
-    "baseUrl": "../..",
     "rootDir": "../..",
     "paths": {
-      "@a16njs/models": ["packages/models/src/index.ts"],
-      "@a16njs/engine": ["packages/engine/src/index.ts"],
-      "@a16njs/glob-hook": ["packages/glob-hook/src/index.ts"],
-      "@a16njs/plugin-cursor": ["packages/plugin-cursor/src/index.ts"],
-      "@a16njs/plugin-claude": ["packages/plugin-claude/src/index.ts"]
+      "@a16njs/models": ["../../packages/models/src/index.ts"],
+      "@a16njs/engine": ["../../packages/engine/src/index.ts"],
+      "@a16njs/glob-hook": ["../../packages/glob-hook/src/index.ts"],
+      "@a16njs/plugin-cursor": ["../../packages/plugin-cursor/src/index.ts"],
+      "@a16njs/plugin-claude": ["../../packages/plugin-claude/src/index.ts"]
     }
   }
 }

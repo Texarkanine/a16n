@@ -1,0 +1,1 @@
+typedoc.versioned.json maps @a16njs/* via ../../packages/<pkg>/src/index.ts with no baseUrl; TypeDoc resolves those paths from cwd packages/docs. Restore historical smokes with the same source paths, never git checkout HEAD -- packages.
