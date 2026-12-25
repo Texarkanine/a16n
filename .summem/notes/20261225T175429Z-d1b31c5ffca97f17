@@ -1,0 +1,1 @@
+Dependabot specificity: exact vitest stays in the vitest group; wildcard @vitest/* loses to no-pattern catch-alls, so coverage-v8 majors miss the vitest PR. Name coverage-v8 exactly or set catch-all patterns to *.

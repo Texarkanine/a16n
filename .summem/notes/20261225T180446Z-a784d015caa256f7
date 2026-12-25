@@ -1,0 +1,1 @@
+Vitest 5 lockstep: bump workspace vitest and root @vitest/coverage-v8 together; nested vi.mock is an error, so packages/cli/test/commands/convert.test.ts must keep that mock at module top level.
