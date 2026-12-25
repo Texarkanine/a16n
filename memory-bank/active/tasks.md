@@ -9,6 +9,10 @@ Move `@vitest/coverage-v8` with the vitest Dependabot group.
 - [x] Fix `.github/dependabot.yaml`: name `@vitest/coverage-v8` exactly in the vitest group; give catch-all groups `patterns: ['*']` so wildcard members are not stolen.
 - [x] Verify: `pnpm lint:check`, `pnpm build`, `pnpm test`, `pnpm typecheck`, `pnpm test:coverage` all passed.
 
+## QA
+
+- [x] Semantic review against plan: PASS (KISS, DRY, YAGNI, Completeness, Regression, Integrity, Documentation)
+
 ## Remaining
 
 - [ ] After this config lands on main, recreate #188 so `@vitest/coverage-v8` moves to `^5.1.2`. Leave #188 open until that happens.
