@@ -1,7 +1,7 @@
 # Active Context
 
 ## Current Task: issue-140-typedoc-baseurl
-**Phase:** PLAN - COMPLETE (re-plan after preflight FAIL)
+**Phase:** BUILD - IN-PROGRESS
 
 ## What Was Done
 - First preflight returned `FAIL (fixable)` with three plan defects: overbroad git restore, nonexistent generator CLI/helpers, and contradictory TDD red-step instructions.
@@ -10,4 +10,4 @@
 - Left the advisory overlay/`extends` redesign out of scope.
 
 ## Next Step
-- Re-run Level 2 preflight via a subagent (`/niko-preflight`).
+- Execute the Level 2 build plan: rewrite `typedoc.versioned.json`, smoke HEAD and engine 0.8.1, trim `techContext.md`.

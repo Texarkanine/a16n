@@ -61,4 +61,14 @@ Migrate versioned TypeDoc TypeScript options off deprecated `baseUrl`, drop `ign
     - Fixable: Unit 1 Step 3 and `Challenges & Mitigations` contradict each other on capturing the TS5101 red step vs landing the config edit in one unit
     - Advisory: Radical innovation sketch to use `"extends": ["./typedoc.json"]` + wildcard `"@a16njs/*": ["../../packages/*/src/index.ts"]`
 
+## 2026-12-25 - PREFLIGHT - COMPLETE (re-run)
+
+* Work completed
+    - Re-validated revised `memory-bank/active/tasks.md` against all Level 2 preflight checks, git history (`@a16njs/engine@0.8.1`), and live TypeDoc 0.28.20 / TypeScript 6.0.3 execution
+    - Overwrote `memory-bank/active/.preflight-status` with first line `PASS WITH ADVISORY`
+* Findings summary
+    - All 7 Level 2 checks passed; all 3 prior fixable defects are resolved
+    - Advisory (Radical Innovation): add a permanent ~3s HEAD-only Vitest live smoke for `typedoc.versioned.json` to close the `ci.yaml` vs `docs.yaml` blind spot
+    - Advisory (minor): Unit 2 is labeled `— executable` despite making no file changes (verification-only smoke for Unit 1)
+
 
