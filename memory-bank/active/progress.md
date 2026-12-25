@@ -71,4 +71,18 @@ Migrate versioned TypeDoc TypeScript options off deprecated `baseUrl`, drop `ign
     - Advisory (Radical Innovation): add a permanent ~3s HEAD-only Vitest live smoke for `typedoc.versioned.json` to close the `ci.yaml` vs `docs.yaml` blind spot
     - Advisory (minor): Unit 2 is labeled `— executable` despite making no file changes (verification-only smoke for Unit 1)
 
+## 2026-12-25 - BUILD - COMPLETE
+
+* Work completed
+    - Migrated `typedoc.versioned.json` off `baseUrl` / `ignoreDeprecations` with rewritten relative `paths`
+    - HEAD and engine 0.8.1 TypeDoc smokes succeeded with no TS5101
+    - Removed the workaround note from `techContext.md`
+    - Full `pnpm test`, `pnpm build`, `pnpm typecheck`, and `pnpm lint:check` passed
+* Decisions made
+    - Did not add the advisory permanent Vitest live smoke
+    - Did not adopt the overlay/`extends` redesign
+* Insights
+    - TypeDoc from cwd `packages/docs` resolves the rewritten `../../packages/...` mappings
+
+
 

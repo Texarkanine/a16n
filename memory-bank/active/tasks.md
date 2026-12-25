@@ -121,6 +121,6 @@ No new technology - validation not required. TypeScript 6 already documents that
 - [x] Implementation plan complete
 - [x] Technology validation complete
 - [x] Pre-Mortem complete
-- [ ] Preflight
-- [ ] Build
+- [x] Preflight
+- [x] Build
 - [ ] QA

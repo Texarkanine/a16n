@@ -1,13 +1,20 @@
 # Active Context
 
 ## Current Task: issue-140-typedoc-baseurl
-**Phase:** BUILD - IN-PROGRESS
+**Phase:** BUILD - COMPLETE
 
 ## What Was Done
-- First preflight returned `FAIL (fixable)` with three plan defects: overbroad git restore, nonexistent generator CLI/helpers, and contradictory TDD red-step instructions.
-- Re-planned Unit 1 to capture TS5101 by stripping `ignoreDeprecations` as an uncommitted diagnostic, then writing the full target config.
-- Re-planned Unit 2 to scoped checkout/restore of `packages/engine/src` and `packages/models/src` at `@a16njs/engine@0.8.1` (`b8ca6f2f`), with TypeDoc always run from cwd `packages/docs`.
-- Left the advisory overlay/`extends` redesign out of scope.
+- Rewrote `packages/docs/typedoc.versioned.json`: removed `baseUrl` and `ignoreDeprecations`, prepended `../../` to each `paths` target.
+- Diagnostic red: stripping `ignoreDeprecations` alone produced TS5101 (exit 3).
+- HEAD TypeDoc smoke and `@a16njs/engine@0.8.1` smoke both succeeded with 0 errors and no TS5101.
+- Restored `packages/engine/src` and `packages/models/src` to HEAD; `typedoc.versioned.json` remained modified.
+- Trimmed the workaround sentence from `memory-bank/techContext.md`.
+- `pnpm --filter docs test` (56), `pnpm test` (17 turbo tasks), `pnpm build`, `pnpm typecheck`, and `pnpm lint:check` all passed.
+- Advisory Vitest live smoke was not added; plan left it out of scope.
+
+## Files Modified
+- `/home/mobaxterm/.cursor/worktrees/issue-140/a16n/packages/docs/typedoc.versioned.json`
+- `/home/mobaxterm/.cursor/worktrees/issue-140/a16n/memory-bank/techContext.md`
 
 ## Next Step
-- Execute the Level 2 build plan: rewrite `typedoc.versioned.json`, smoke HEAD and engine 0.8.1, trim `techContext.md`.
+- Run Level 2 QA via a subagent (`/niko-qa`).
