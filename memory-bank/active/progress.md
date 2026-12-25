@@ -27,3 +27,38 @@ Migrate versioned TypeDoc TypeScript options off deprecated `baseUrl`, drop `ign
 * Insights
     - `packages/docs` and `packages/engine` are sibling directories, so rewritten `../../packages/...` mappings resolve from either TypeDoc config base or `--tsconfig` base
 
+## 2026-12-25 - PREFLIGHT - FAIL (fixable)
+
+* Work completed
+    - Preflight rejected the first plan on three fixable defects
+* Decisions made
+    - Return to plan rather than build
+* Insights
+    - `git checkout HEAD -- packages` would revert `typedoc.versioned.json`
+    - Generator checkout helpers are private; `main()` has no single-tag mode
+    - TypeDoc resolves versioned `paths` from cwd `packages/docs`
+
+## 2026-12-25 - PLAN - COMPLETE (re-plan)
+
+* Work completed
+    - Rewrote `tasks.md` to address the three preflight findings
+* Decisions made
+    - Diagnostic red: strip `ignoreDeprecations` only, then immediately write the full target config
+    - Historical smoke checkouts only engine and models sources at `b8ca6f2f`
+    - Overlay/`extends` redesign stays out of scope
+* Insights
+    - Engine 0.8.1 and HEAD have matching file lists for engine/src and models/src; only contents differ
+
+
+## 2026-12-25 - PREFLIGHT - COMPLETE
+
+* Work completed
+    - Validated `memory-bank/active/tasks.md` against Level 2 preflight checks, codebase reality, and TypeDoc 0.28.20 / TypeScript 6.0.3
+    - Wrote `memory-bank/active/.preflight-status` with first line `FAIL (fixable)`
+* Findings summary
+    - Fixable: Unit 2 Step 4's `git checkout HEAD -- packages` would revert Unit 1's uncommitted edit to `packages/docs/typedoc.versioned.json`, and `packages/*/src` matches `packages/docs/src`
+    - Fixable: Unit 2 Step 4 references unexported private helpers and a nonexistent one-tag CLI invocation in `generate-versioned-api.ts`
+    - Fixable: Unit 1 Step 3 and `Challenges & Mitigations` contradict each other on capturing the TS5101 red step vs landing the config edit in one unit
+    - Advisory: Radical innovation sketch to use `"extends": ["./typedoc.json"]` + wildcard `"@a16njs/*": ["../../packages/*/src/index.ts"]`
+
+

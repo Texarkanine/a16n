@@ -1,13 +1,13 @@
 # Active Context
 
 ## Current Task: issue-140-typedoc-baseurl
-**Phase:** PLAN - COMPLETE
+**Phase:** PLAN - COMPLETE (re-plan after preflight FAIL)
 
 ## What Was Done
-- Confirmed issue #140 is unresolved: `typedoc.versioned.json` still sets `baseUrl` and `ignoreDeprecations`.
-- Planned the TypeScript 6 migration: prepend `../..` to each `paths` target, remove `baseUrl` and `ignoreDeprecations`.
-- Verification is TypeDoc generation success without TS5101, including a retained `@a16njs/engine@0.8.1` smoke, plus trimming `techContext.md`.
-- JSON-key assertions were rejected as change-detectors.
+- First preflight returned `FAIL (fixable)` with three plan defects: overbroad git restore, nonexistent generator CLI/helpers, and contradictory TDD red-step instructions.
+- Re-planned Unit 1 to capture TS5101 by stripping `ignoreDeprecations` as an uncommitted diagnostic, then writing the full target config.
+- Re-planned Unit 2 to scoped checkout/restore of `packages/engine/src` and `packages/models/src` at `@a16njs/engine@0.8.1` (`b8ca6f2f`), with TypeDoc always run from cwd `packages/docs`.
+- Left the advisory overlay/`extends` redesign out of scope.
 
 ## Next Step
-- Run Level 2 preflight via a subagent (`/niko-preflight`).
+- Re-run Level 2 preflight via a subagent (`/niko-preflight`).
