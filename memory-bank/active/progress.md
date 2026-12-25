@@ -94,5 +94,17 @@ Migrate versioned TypeDoc TypeScript options off deprecated `baseUrl`, drop `ign
     - No blocking findings: all 4 acceptance criteria verified first-hand; KISS/DRY/YAGNI/Completeness/Regression/Integrity/Documentation all clean
     - Advisory (non-blocking, carried from Preflight): `typedoc.versioned.json` unexercised on PRs (`ci.yaml` runs only `docs:build:current`); ~3s Vitest smoke would close the blind spot — follow-up issue candidate, out of scope for #140
 
+## 2026-12-25 - REFLECT - COMPLETE
+
+* Work completed
+    - Wrote `memory-bank/active/reflection/reflection-issue-140.md`
+    - Reconciled persistent files: techContext already accurate after the build trim; productContext and systemPatterns skipped
+* Decisions made
+    - Left the CI Vitest smoke and overlay redesign as follow-up candidates, not part of this task
+* Insights
+    - Versioned TypeDoc `paths` resolve from cwd `packages/docs`
+    - Historical smokes must restore only the source trees they checked out
+
+
 
 
