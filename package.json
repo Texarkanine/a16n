@@ -15,13 +15,13 @@
     "clean": "turbo run clean && rimraf node_modules"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^4.1.12",
+    "@vitest/coverage-v8": "^5.1.2",
     "husky": "^9.1.7",
     "oxlint": "^1.95.0",
     "rimraf": "^6.1.4",
     "turbo": "^2.11.13",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   },
   "pnpm": {
     "overrides": {

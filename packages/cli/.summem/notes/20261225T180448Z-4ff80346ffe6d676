@@ -1,0 +1,1 @@
+convert.test.ts git-ignore vi.mock must stay at module top level; Vitest 5 throws if that mock is nested in describe.

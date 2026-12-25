@@ -17,6 +17,23 @@ import {
   removeFromPreCommitHook,
 } from '../../src/git-ignore.js';
 
+vi.mock('../../src/git-ignore.js', async (importOriginal) => {
+  const original = await importOriginal<typeof import('../../src/git-ignore.js')>();
+  return {
+    ...original,
+    isGitRepo: vi.fn(),
+    isGitIgnored: vi.fn(),
+    isGitTracked: vi.fn(),
+    getIgnoreSource: vi.fn(),
+    addToGitIgnore: vi.fn(),
+    addToGitExclude: vi.fn(),
+    updatePreCommitHook: vi.fn(),
+    removeFromGitIgnore: vi.fn(),
+    removeFromGitExclude: vi.fn(),
+    removeFromPreCommitHook: vi.fn(),
+  };
+});
+
 /**
  * Unit tests for the convert command handler.
  * Tests the command logic in isolation using mock engine and IO.
@@ -275,23 +292,6 @@ describe('handleConvert', () => {
   });
 
   describe('git-ignore match mode', () => {
-    vi.mock('../../src/git-ignore.js', async (importOriginal) => {
-      const original = await importOriginal<typeof import('../../src/git-ignore.js')>();
-      return {
-        ...original,
-        isGitRepo: vi.fn(),
-        isGitIgnored: vi.fn(),
-        isGitTracked: vi.fn(),
-        getIgnoreSource: vi.fn(),
-        addToGitIgnore: vi.fn(),
-        addToGitExclude: vi.fn(),
-        updatePreCommitHook: vi.fn(),
-        removeFromGitIgnore: vi.fn(),
-        removeFromGitExclude: vi.fn(),
-        removeFromPreCommitHook: vi.fn(),
-      };
-    });
-
     it('should error on unknown conflict resolution value', async () => {
       vi.mocked(isGitRepo).mockResolvedValue(true);
       // Mixed status: first source ignored via .gitignore, second not ignored

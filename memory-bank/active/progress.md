@@ -61,5 +61,19 @@ Fix Dependabot so a vitest major updates `@vitest/coverage-v8` in the same pull 
 * Insights
     - PR #193 currently changes only Dependabot config and does not bump coverage-v8
 
+## 2026-12-25 - BUILD - COMPLETE
+
+* Work completed
+    - Reproduced mixed vitest 5.1.2 / coverage-v8 4.1.12 coverage failure
+    - Bumped workspace `vitest` and root `@vitest/coverage-v8` to `^5.1.2` and refreshed the lockfile
+    - Hoisted `vi.mock` in `packages/cli/test/commands/convert.test.ts` so Vitest 5 accepts it
+    - Ran lint, build, test, typecheck, and coverage successfully
+* Decisions made
+    - Supersede #188 on this branch because #188 cannot be edited in place
+    - Leave #188 open while its coverage-v8 range stays on 4
+* Insights
+    - CI on #188 also failed `convert.test.ts` under Vitest 5 because nested `vi.mock` is now an error
+    - Coverage succeeding after the lockstep bump is the check that #188 lacked
+
 
 

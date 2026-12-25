@@ -1,12 +1,12 @@
 # Active Context
 
 **Current Task:** issue-192 — Move @vitest/coverage-v8 with the vitest group
-**Phase:** COMPLEXITY-ANALYSIS - COMPLETE
+**Phase:** BUILD - COMPLETE
 
 ## What Was Done
 
-Classified the rework as Level 1. The remaining work is an isolated CI/dependency lockstep bug: Dependabot grouping plus getting `@vitest/coverage-v8` onto `^5.1.2` with `vitest`.
+Superseded #188 on this branch: Dependabot grouping stays, `vitest` and `@vitest/coverage-v8` are both `^5.1.2`, and the CLI convert mock is hoisted for Vitest 5. Local lint, build, test, typecheck, and coverage passed.
 
 ## Next Step
 
-Load the Level 1 workflow and build.
+QA phase.
