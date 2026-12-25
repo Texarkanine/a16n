@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.14.3](https://github.com/Texarkanine/a16n/compare/@a16njs/docs@0.14.2...@a16njs/docs@0.14.3) (2026-12-25)
+
+
+### Bug Fixes
+
+* **ci:** keep coverage-v8 lockstep with vitest ([#193](https://github.com/Texarkanine/a16n/issues/193)) ([cf3d2d0](https://github.com/Texarkanine/a16n/commit/cf3d2d0418ff73fc25ace02df7847eb2da217743))
+* **docs:** migrate versioned TypeDoc off deprecated baseUrl ([#194](https://github.com/Texarkanine/a16n/issues/194)) ([219b4a9](https://github.com/Texarkanine/a16n/commit/219b4a9bd96cc811388ba8308021ab9df52fec9b))
+
 ## [0.14.2](https://github.com/Texarkanine/a16n/compare/@a16njs/docs@0.14.1...@a16njs/docs@0.14.2) (2026-10-09)
 
 
