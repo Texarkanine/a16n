@@ -123,4 +123,12 @@ No new technology - validation not required. TypeScript 6 already documents that
 - [x] Pre-Mortem complete
 - [x] Preflight
 - [x] Build
-- [ ] QA
+- [x] QA
+
+## QA Results
+
+**Result: PASS** (status: `memory-bank/active/.qa-validation-status`)
+
+- All 4 acceptance criteria verified first-hand: `baseUrl` and `ignoreDeprecations` gone from `typedoc.versioned.json` with no broader silence anywhere; HEAD and `@a16njs/engine@0.8.1` smokes independently re-run during QA, both exit 0 with no TS5101; sources restored and tree clean.
+- Semantic review clean: minimal config-only diff (KISS/DRY/YAGNI), all 3 units complete with no stubs or debris, diagnostic red correctly uncommitted, `techContext.md` note trimmed precisely, READMEs confirmed free of the workaround note.
+- Advisory (non-blocking, carried from Preflight): `typedoc.versioned.json` is unexercised on PRs (`ci.yaml` runs only `docs:build:current`); a ~3s Vitest smoke would guard it. Out of scope for #140; follow-up issue candidate at Reflect/Archive.

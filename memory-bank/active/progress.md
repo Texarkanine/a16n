@@ -84,5 +84,15 @@ Migrate versioned TypeDoc TypeScript options off deprecated `baseUrl`, drop `ign
 * Insights
     - TypeDoc from cwd `packages/docs` resolves the rewritten `../../packages/...` mappings
 
+## 2026-12-25 - QA - COMPLETE (PASS)
+
+* Work completed
+    - Semantic review of committed implementation (0f47e1ea, clean tree) against plan and acceptance criteria
+    - Independently re-ran HEAD and `@a16njs/engine@0.8.1` TypeDoc smokes: both exit 0, 0 errors, no TS5101; scoped checkout restored, tree clean, `/tmp` outputs removed
+    - Wrote `memory-bank/active/.qa-validation-status` (first line `PASS`); recorded QA results in `tasks.md`
+* Findings summary
+    - No blocking findings: all 4 acceptance criteria verified first-hand; KISS/DRY/YAGNI/Completeness/Regression/Integrity/Documentation all clean
+    - Advisory (non-blocking, carried from Preflight): `typedoc.versioned.json` unexercised on PRs (`ci.yaml` runs only `docs:build:current`); ~3s Vitest smoke would close the blind spot — follow-up issue candidate, out of scope for #140
+
 
 

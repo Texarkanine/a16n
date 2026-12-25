@@ -1,7 +1,7 @@
 # Active Context
 
 ## Current Task: issue-140-typedoc-baseurl
-**Phase:** BUILD - COMPLETE
+**Phase:** QA - COMPLETE (PASS)
 
 ## What Was Done
 - Rewrote `packages/docs/typedoc.versioned.json`: removed `baseUrl` and `ignoreDeprecations`, prepended `../../` to each `paths` target.
