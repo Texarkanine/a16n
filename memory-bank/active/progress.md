@@ -37,4 +37,16 @@ Fix Dependabot so a vitest major updates `@vitest/coverage-v8` in the same pull 
 * Decisions made
     - Approved implementation as PASS with zero blocking findings
 
+## 2026-12-25 - REWORK - INITIATED
+
+* Work completed
+    - Operator requested rework of issue-192
+    - Recorded surviving finding: #192 still requires updating #188 so `@vitest/coverage-v8` is `^5.1.2`, or superseding #188 with an equivalent lockstep bump
+* Decisions made
+    - Complexity remains Level 1
+    - Recreating #188 only after #193 lands does not satisfy the current requirement
+    - Leave #188 open while coverage-v8 stays on 4
+* Operator feedback
+    - Surviving finding: Issue #192 requires updating https://github.com/Texarkanine/a16n/pull/188 so the `@vitest/coverage-v8` range is `^5.1.2`, or superseding #188 with an equivalent lockstep bump. #188 is still open with coverage-v8 at `^4.1.12`. Recreating #188 only after https://github.com/Texarkanine/a16n/pull/193 lands does not satisfy the current requirement. Leave #188 open while coverage-v8 stays on 4.
+
 
