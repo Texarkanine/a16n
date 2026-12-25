@@ -1,7 +1,7 @@
 # Active Context
 
 **Current Task:** issue-192 — Move @vitest/coverage-v8 with the vitest group
-**Phase:** BUILD - COMPLETE
+**Phase:** QA - COMPLETE (PASS)
 
 ## What Was Done
 
@@ -9,4 +9,4 @@ Superseded #188 on this branch: Dependabot grouping stays, `vitest` and `@vitest
 
 ## Next Step
 
-QA phase.
+Level 1 wrap-up, then update pull request #193.

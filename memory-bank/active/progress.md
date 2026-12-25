@@ -75,5 +75,17 @@ Fix Dependabot so a vitest major updates `@vitest/coverage-v8` in the same pull 
     - CI on #188 also failed `convert.test.ts` under Vitest 5 because nested `vi.mock` is now an error
     - Coverage succeeding after the lockstep bump is the check that #188 lacked
 
+## 2026-12-25 - QA - COMPLETE
+
+* Work completed
+    - Reviewed the rework diff (Dependabot groups, version ranges, lockfile, `convert.test.ts`) against `projectbrief.md` and `tasks.md`
+    - Re-ran frozen-lockfile install, lint, build, typecheck, test:coverage (1180 tests), and the docs build; all passed
+    - Checked the Dependabot specificity claim against `dependabot-core` source
+    - Recorded PASS in `memory-bank/active/.qa-validation-status`
+* Decisions made
+    - PASS with no blocking findings; three advisories recorded
+* Insights
+    - Vitest 5 needs Node >=22.12, but Vite 8 already did, so the contributor floor did not move
+
 
 
