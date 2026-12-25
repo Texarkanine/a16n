@@ -15,3 +15,15 @@ Migrate versioned TypeDoc TypeScript options off deprecated `baseUrl`, drop `ign
 * Insights
     - Current TypeDoc (`typedoc.json`) already omits `baseUrl`; the debt is isolated to `typedoc.versioned.json`
     - `techContext.md` still documents the `ignoreDeprecations` workaround
+
+## 2026-12-25 - PLAN - COMPLETE
+
+* Work completed
+    - Wrote the Level 2 plan in `tasks.md`
+    - Identified the TypeScript 6 migration: prepend `../..` to versioned `paths`, drop `baseUrl` and `ignoreDeprecations`
+* Decisions made
+    - Verify with TypeDoc generation smokes (HEAD engine + retained `@a16njs/engine@0.8.1`), not JSON-key assertions
+    - Keep the existing alias set; do not add `plugin-a16n` / `plugin-agentsmd` unless the smoke requires it
+* Insights
+    - `packages/docs` and `packages/engine` are sibling directories, so rewritten `../../packages/...` mappings resolve from either TypeDoc config base or `--tsconfig` base
+

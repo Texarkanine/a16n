@@ -1,12 +1,13 @@
 # Active Context
 
 ## Current Task: issue-140-typedoc-baseurl
-**Phase:** COMPLEXITY-ANALYSIS - COMPLETE
+**Phase:** PLAN - COMPLETE
 
 ## What Was Done
-- Confirmed issue #140 is still open and unresolved on `main`: `packages/docs/typedoc.versioned.json` still sets `compilerOptions.baseUrl` and `ignoreDeprecations: "6.0"`.
-- Treated the issue description as approved intent.
-- Classified the work as Level 2: a self-contained docs-config migration with a small design choice (how TypeDoc + TypeScript 6 resolve `paths` without `baseUrl`) and a versioned generate smoke.
+- Confirmed issue #140 is unresolved: `typedoc.versioned.json` still sets `baseUrl` and `ignoreDeprecations`.
+- Planned the TypeScript 6 migration: prepend `../..` to each `paths` target, remove `baseUrl` and `ignoreDeprecations`.
+- Verification is TypeDoc generation success without TS5101, including a retained `@a16njs/engine@0.8.1` smoke, plus trimming `techContext.md`.
+- JSON-key assertions were rejected as change-detectors.
 
 ## Next Step
-- Load the Level 2 workflow and run the plan phase.
+- Run Level 2 preflight via a subagent (`/niko-preflight`).
