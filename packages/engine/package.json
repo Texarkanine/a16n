@@ -44,7 +44,7 @@
   "devDependencies": {
     "@a16njs/plugin-cursor": "workspace:*",
     "@a16njs/plugin-claude": "workspace:*",
-    "@types/node": "^25.9.12",
+    "@types/node": "^25.9.13",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
